@@ -14,6 +14,7 @@ tags:
 status: published
 createdAt: '2026-12-25T10:41:04.575Z'
 publishedAt: '2026-12-25T10:42:19.715Z'
+updatedAt: '2026-12-25T10:43:34.837Z'
 slug: perfume-bundles-for-every-fragrance-occasion
 redirects: []
 extensions: {}
